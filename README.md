@@ -1,8 +1,9 @@
-<!-- 
+--- 
 include: true
 tags: [skin, drug delivery]
 subjects: [Segmentation, Dermis / Skin] 
--->
+---
+
 # skin_drug_delivery
 
 The tools allow to measure the penetration depth of a fluorescently stained molecule into the skin.
